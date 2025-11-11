@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    margin: 20px;
+}
+h1 {
+    text-align: center;
+}
+.gallery-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
+    border: 1px solid aqua;
+    background-color: aqua;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.product-card {
+    flex: [grow] [shrink] [basis];
+    flex: 1 1 200px;
+    min-height: 200px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2em;
+    font-weight: bold;
+}
